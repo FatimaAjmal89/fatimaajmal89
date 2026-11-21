@@ -11,14 +11,11 @@
 </p>
 
 ---
+📌 About Me
 
-## 📌 About Me
-
-- 🎓 **Software Engineering Student** passionate about backend architecture and applied AI/ML.
-- 🛠️ Currently focusing on **Machine Learning pipelines (Scikit-Learn, Hyperparameter Tuning)** and **Web Applications (Spring Boot, Flask)**.
-- 💡 Interested in design patterns, clean architecture, database optimization, and end-to-end software development.
-
----
+* 🎓 Software Engineering Student passionate about backend development and applied AI/ML.
+* 🛠️ Currently focusing on Machine Learning and Deep Learning, working with Scikit-Learn, PyTorch, ANN/CNN, and data preprocessing pipelines.
+* 💻 Building Web Applications using Spring Boot, Flask, and Python.
 
 ## 🛠️ Tech Stack & Expertise
 
