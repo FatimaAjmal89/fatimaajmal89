@@ -1,4 +1,4 @@
-<<h1 align="center">Hi 👋, I'm Fatimah Ajmal</h1>
+<h1 align="center">Hi 👋, I'm Fatimah Ajmal</h1>
 <h3 align="center">Software Engineering Student | Backend Developer</h3>
 
 <p align="center">
